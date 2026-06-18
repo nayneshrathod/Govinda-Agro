@@ -1,0 +1,6 @@
+{
+  "name": "Govinda Agro Engineering",
+  "description": "Premium agricultural implements and heavy tractor-mounted machinery showcasing app for farmers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
